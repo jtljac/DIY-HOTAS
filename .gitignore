@@ -1,0 +1,18 @@
+# IDE
+.idea/
+.vscode/
+
+# Kicad
+PCB/**/*-backups/
+PCB/**/output
+PCB/**/production
+PCB/**/*.csv
+
+fp-info-cache
+*kleplace.log
+
+# Freecad
+*.FCBak
+
+# Musc
+export/
